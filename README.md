@@ -1,5 +1,9 @@
 # 🐼 Anallux | Design Social Media
 
+> Protótipo inicial do projeto. A versão atual é a [Anallux-Landing-Page](https://github.com/AXcode-web/Anallux-Landing-Page).
+
+🖥️ **Live demo:** https://axcode-web.github.io/Anallux-Prototipo/
+
 Landing page moderna, visualmente marcante e totalmente responsiva desenvolvida para a **Anallux**, uma agência criativa especializada em design para redes sociais, branding e presença digital estratégica. O projeto foi criado com o objetivo de refletir a identidade ousada da marca, utilizando animações, contraste visual e uma experiência centrada no usuário.
 
 ## 💡 Funcionalidades
@@ -25,22 +29,22 @@ Landing page moderna, visualmente marcante e totalmente responsiva desenvolvida 
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/AXcode-web/Anallux-site.git
+   git clone https://github.com/AXcode-web/Anallux-Prototipo.git
    ```
    
 2. **Acesse a pasta do projeto:**
    ```bash
-   cd Anallux-site
+   cd Anallux-Prototipo
    ```
 3. **Abra o arquivo *index.html* no seu navegador.**
 
 ## 🖥️ Live Demo
 
-🔗 [Anallux | Design Social Media](https://axcode-web.github.io/Anallux-site/)
+🔗 [Anallux | Design Social Media](https://axcode-web.github.io/Anallux-Prototipo/)
 
 ## 📁 Estrutura de arquivos
 ```bash
-Anallux-Site/
+Anallux-Prototipo/
 ├── index.html                          # Página principal do site
 ├── style.css                           # Estilos personalizados
 ├── img/
